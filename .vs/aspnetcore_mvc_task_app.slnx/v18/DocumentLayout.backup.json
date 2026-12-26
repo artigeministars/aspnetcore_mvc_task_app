@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Data\\Migrations\\20261226152659_identity_ek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:aspnetcore_mvc_task_app\\Data\\Migrations\\20261226152659_identity_ek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|c:\\users\\gemini\\downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|solutionrelative:aspnetcore_mvc_task_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|c:\\users\\gemini\\downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|solutionrelative:aspnetcore_mvc_task_app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|c:\\users\\gemini\\downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\controllers\\assignmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|solutionrelative:aspnetcore_mvc_task_app\\controllers\\assignmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|c:\\users\\gemini\\downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|solutionrelative:aspnetcore_mvc_task_app\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|c:\\users\\gemini\\downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FEE75D21-49C1-D148-0F11-45FDA075A7A1}|aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app.csproj|solutionrelative:aspnetcore_mvc_task_app\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261226152659_identity_ek.cs",
+              "DocumentMoniker": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Data\\Migrations\\20261226152659_identity_ek.cs",
+              "RelativeDocumentMoniker": "aspnetcore_mvc_task_app\\Data\\Migrations\\20261226152659_identity_ek.cs",
+              "ToolTip": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Data\\Migrations\\20261226152659_identity_ek.cs",
+              "RelativeToolTip": "aspnetcore_mvc_task_app\\Data\\Migrations\\20261226152659_identity_ek.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T15:26:59.396Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\appsettings.json",
+              "RelativeDocumentMoniker": "aspnetcore_mvc_task_app\\appsettings.json",
+              "ToolTip": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\appsettings.json",
+              "RelativeToolTip": "aspnetcore_mvc_task_app\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-26T14:56:00.237Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Program.cs",
+              "RelativeDocumentMoniker": "aspnetcore_mvc_task_app\\Program.cs",
+              "ToolTip": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Program.cs",
+              "RelativeToolTip": "aspnetcore_mvc_task_app\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T14:54:14.856Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssignmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Controllers\\AssignmentsController.cs",
+              "RelativeDocumentMoniker": "aspnetcore_mvc_task_app\\Controllers\\AssignmentsController.cs",
+              "ToolTip": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Controllers\\AssignmentsController.cs",
+              "RelativeToolTip": "aspnetcore_mvc_task_app\\Controllers\\AssignmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T14:53:36.545Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Models\\Assignment.cs",
+              "RelativeDocumentMoniker": "aspnetcore_mvc_task_app\\Models\\Assignment.cs",
+              "ToolTip": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Models\\Assignment.cs",
+              "RelativeToolTip": "aspnetcore_mvc_task_app\\Models\\Assignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T14:45:34.632Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Dockerfile",
+              "RelativeDocumentMoniker": "aspnetcore_mvc_task_app\\Dockerfile",
+              "ToolTip": "C:\\Users\\gemini\\Downloads\\projects\\aspnetcore_mvc_task_app\\aspnetcore_mvc_task_app\\Dockerfile",
+              "RelativeToolTip": "aspnetcore_mvc_task_app\\Dockerfile",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-26T14:43:49.186Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
